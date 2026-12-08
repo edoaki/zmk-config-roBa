@@ -138,21 +138,45 @@
     };
 
     behaviors {
-        #define PAIR_HOLD_TAP(name, pair_macro)
-
-        name: name {
+        paren_key: paren_key {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
             tapping-term-ms = <160>;
-            bindings = <&pair_macro>, <&kp>;
+            bindings = <&pair_parens>, <&kp>;
         };
 
-        PAIR_HOLD_TAP(paren_key, pair_parens)
-        PAIR_HOLD_TAP(bracket_key, pair_brackets)
-        PAIR_HOLD_TAP(brace_key, pair_braces)
-        PAIR_HOLD_TAP(dquote_key, pair_dquotes)
-        PAIR_HOLD_TAP(squote_key, pair_squotes)
+        bracket_key: bracket_key {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <160>;
+            bindings = <&pair_brackets>, <&kp>;
+        };
+
+        brace_key: brace_key {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <160>;
+            bindings = <&pair_braces>, <&kp>;
+        };
+
+        dquote_key: dquote_key {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <160>;
+            bindings = <&pair_dquotes>, <&kp>;
+        };
+
+        squote_key: squote_key {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <160>;
+            bindings = <&pair_squotes>, <&kp>;
+        };
 
         encoder_msc_up_down: encoder_msc_up_down {
             compatible = "zmk,behavior-sensor-rotate";
