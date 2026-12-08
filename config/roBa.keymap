@@ -34,7 +34,11 @@
 
 &trackball_listener {
     // 2/5 * 17/4 = 1.7. Scale down first to keep ZMK's 16-bit products in range.
-    input-processors = <&zip_temp_layer 3 10000>, <&zip_xy_scaler 2 5>, <&zip_xy_scaler 17 4>;
+
+    input-processors =
+        <&zip_temp_layer 3 10000>,
+        <&zip_xy_scaler 2 5>,
+        <&zip_xy_scaler 17 4>;
 };
 
 &mkp_input_listener { input-processors = <&zip_temp_layer 3 10000>; };
@@ -134,13 +138,14 @@
     };
 
     behaviors {
-#define PAIR_HOLD_TAP(name, pair_macro)           \
-        name: name {                              \
-            compatible = "zmk,behavior-hold-tap"; \
-            #binding-cells = <2>;                 \
-            flavor = "tap-preferred";             \
-            tapping-term-ms = <160>;              \
-            bindings = <&pair_macro>, <&kp>;      \
+        #define PAIR_HOLD_TAP(name, pair_macro)
+
+        name: name {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <160>;
+            bindings = <&pair_macro>, <&kp>;
         };
 
         PAIR_HOLD_TAP(paren_key, pair_parens)
@@ -175,10 +180,10 @@
 
         SYMBOL {
             bindings = <
-&trans  &kp AMPERSAND    &kp ASTERISK  &kp NON_US_BACKSLASH  &trans                            &kp EQUAL                    &kp UNDERSCORE                 &kp TILDE              &kp GRAVE                    &kp PIPE
-&none   &kp DOLLAR       &kp PERCENT   &kp LCTRL             &kp PLUS  &trans          &trans  &dquote_key 0 DOUBLE_QUOTES  &paren_key 0 LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &bracket_key 0 LEFT_BRACKET  &kp RIGHT_BRACKET
-&trans  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans    &trans          &trans  &squote_key 0 SQT            &brace_key 0 LEFT_BRACE        &kp RIGHT_BRACE        &trans                       &trans
-&trans  &trans           &trans        &trans                &trans    &kp LEFT_SHIFT  &trans  &trans                                                                                                          &trans
+&trans     &kp AMPERSAND    &kp ASTERISK  &kp NON_US_BACKSLASH  &trans                                &kp EQUAL                    &kp UNDERSCORE                 &kp TILDE              &kp GRAVE                    &kp PIPE
+&kp QMARK  &kp DOLLAR       &kp PERCENT   &kp LCTRL             &kp PLUS  &trans              &trans  &dquote_key 0 DOUBLE_QUOTES  &paren_key 0 LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &bracket_key 0 LEFT_BRACKET  &kp RIGHT_BRACKET
+&trans     &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans    &trans              &trans  &squote_key 0 SQT            &brace_key 0 LEFT_BRACE        &kp RIGHT_BRACE        &trans                       &trans
+&trans     &trans           &trans        &trans                &trans    &kp LEFT_SHIFT      &trans  &trans                                                                                                          &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -186,10 +191,10 @@
 
         NUM {
             bindings = <
-&trans        &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans                        &trans  &kp LG(LEFT)  &kp UP_ARROW    &kp LG(RIGHT)  &trans
-&kp NUMBER_0  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp NUMBER_0  &trans  &trans  &trans  &kp LEFT      &kp DOWN_ARROW  &kp RIGHT      &kp PAGE_UP
-&trans        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans        &trans  &trans  &trans  &kp LG(PLUS)  &kp LG(N0)      &kp LG(MINUS)  &kp PAGE_DOWN
-&trans        &trans        &trans        &trans        &trans        &trans  &trans  &trans                                               &trans
+&trans        &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans                            &trans  &kp LG(LEFT)  &kp UP_ARROW    &kp LG(RIGHT)  &trans
+&kp NUMBER_0  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp NUMBER_0  &trans      &trans  &trans  &kp LEFT      &kp DOWN_ARROW  &kp RIGHT      &kp PAGE_UP
+&trans        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans        &trans      &trans  &trans  &kp LG(PLUS)  &kp LG(N0)      &kp LG(MINUS)  &kp PAGE_DOWN
+&trans        &trans        &trans        &trans        &trans        &trans      &trans  &trans                                               &trans
             >;
 
             sensor-bindings = <&encoder_msc_up_down>;
