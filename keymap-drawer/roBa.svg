@@ -402,15 +402,13 @@ path.combo {
 </g>
 <g transform="translate(504, 99)" class="key keypos-17">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;dquote_key</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">DOUBLE_QUO…</tspan>
-</text>
+<text x="0" y="0" class="key tap">&quot;</text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">&amp;pair_dquo…</tspan></text>
 </g>
 <g transform="translate(560, 92)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;paren_key</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">LEFT_PAREN…</tspan>
-</text>
+<text x="0" y="0" class="key tap">(</text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">&amp;pair_pare…</tspan></text>
 </g>
 <g transform="translate(617, 84)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -418,9 +416,8 @@ path.combo {
 </g>
 <g transform="translate(673, 98)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;bracket_k…</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">LEFT_BRACK…</tspan>
-</text>
+<text x="0" y="0" class="key tap">[</text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">&amp;pair_brac…</tspan></text>
 </g>
 <g transform="translate(729, 119)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -456,15 +453,13 @@ path.combo {
 </g>
 <g transform="translate(504, 155)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;squote_key</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">SQT</tspan>
-</text>
+<text x="0" y="0" class="key tap">&#x27;</text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">&amp;pair_squo…</tspan></text>
 </g>
 <g transform="translate(560, 148)" class="key keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 70%">&amp;brace_key</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">0</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">LEFT_BRACE</tspan>
-</text>
+<text x="0" y="0" class="key tap">{</text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">&amp;pair_brac…</tspan></text>
 </g>
 <g transform="translate(617, 140)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
