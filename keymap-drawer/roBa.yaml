@@ -55,17 +55,17 @@ layers:
   - '~'
   - '`'
   - '|'
-  - ''
+  - '?'
   - $
   - '%'
   - LCTRL
   - +
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '"', h: '&pair_dquotes'}
-  - {t: (, h: '&pair_parens'}
+  - '&dquote_key 0 DOUBLE_QUOTES'
+  - '&paren_key 0 LEFT_PARENTHESIS'
   - )
-  - {t: '[', h: '&pair_brackets'}
+  - '&bracket_key 0 LEFT_BRACKET'
   - ']'
   - {t: ▽, type: trans}
   - '!'
@@ -74,8 +74,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '''', h: '&pair_squotes'}
-  - {t: '{', h: '&pair_braces'}
+  - '&squote_key 0 SQT'
+  - '&brace_key 0 LEFT_BRACE'
   - '}'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
