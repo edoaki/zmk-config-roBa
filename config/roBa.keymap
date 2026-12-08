@@ -32,7 +32,10 @@
     >;
 };
 
-&trackball_listener { input-processors = <&zip_temp_layer 3 10000>; };
+&trackball_listener {
+    // 2/5 * 17/4 = 1.7. Scale down first to keep ZMK's 16-bit products in range.
+    input-processors = <&zip_temp_layer 3 10000>, <&zip_xy_scaler 2 5>, <&zip_xy_scaler 17 4>;
+};
 
 &mkp_input_listener { input-processors = <&zip_temp_layer 3 10000>; };
 
